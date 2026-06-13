@@ -12,7 +12,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -trimpath \
     -ldflags="-s -w -X github.com/mizanproxy/mizan/internal/version.Version=${VERSION} -X github.com/mizanproxy/mizan/internal/version.Commit=${COMMIT} -X github.com/mizanproxy/mizan/internal/version.Date=${DATE}" \
     -o /out/mizan ./cmd/mizan
 
-FROM alpine:3.23 AS runtime-base
+FROM alpine:3.24 AS runtime-base
 
 RUN apk add --no-cache ca-certificates \
     && addgroup -S mizan \
