@@ -13,20 +13,20 @@
     "test:e2e": "npm run e2e:prepare && playwright test"
   },
   "dependencies": {
-    "@xyflow/react": "^12.10.2",
-    "lucide-react": "^1.11.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "@xyflow/react": "^12.11.2",
+    "lucide-react": "^1.24.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
   },
   "devDependencies": {
-    "@playwright/test": "^1.59.1",
-    "@types/node": "^25.6.0",
-    "@types/react": "^19.0.0",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "@types/react": "^19.2.17",
     "@types/react-dom": "^19.0.0",
-    "@vitejs/plugin-react": "^6.0.1",
-    "@vitest/coverage-v8": "^4.1.5",
-    "typescript": "^6.0.3",
-    "vite": "^8.0.10",
+    "@vitejs/plugin-react": "^6.0.3",
+    "@vitest/coverage-v8": "^4.1.10",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.4",
     "vitest": "^4.1.5"
   }
 }
